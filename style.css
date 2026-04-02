@@ -1,0 +1,94 @@
+/body {
+    background-color: #e6f2ff;
+    font-family: Arial;
+}
+
+/* HEADER */
+header {
+    background-color: #0066cc;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* NAVBAR */
+nav {
+    background-color: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* Perubahan navbar */
+.home {
+    color: yellow;
+}
+
+.profil {
+    text-decoration: underline;
+}
+
+.berita {
+    font-weight: bold;
+}
+
+.kontak {
+    font-size: 20px;
+}
+
+/* DROPDOWN */
+.dropdown {
+    display: inline-block;
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #555;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px;
+    color: white;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* LAYOUT */
+.container {
+    display: flex;
+}
+
+aside {
+    width: 25%;
+    background-color: #ccc;
+    padding: 10px;
+}
+
+main {
+    width: 75%;
+    padding: 10px;
+}
+
+/* MEDIA */
+img, video, audio {
+    display: block;
+    margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #0066cc;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
